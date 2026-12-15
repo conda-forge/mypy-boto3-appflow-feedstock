@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: mypy-boto3-appflow
-  version: "1.44.0"
+  version: "1.45.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name | replace('-', '_') }}-${{ version }}.tar.gz
-  sha256: a6aac5a8b41a6aa81f4f5cfef84c877b3c11f0c515ed9b308f8b3538b42f1780
+  sha256: e7843f9c86711233872eba4ede0f6e5d093f29e3c4b53d74619c5cfdf0755160
 
 build:
   number: 0
